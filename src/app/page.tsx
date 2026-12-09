@@ -1,4 +1,5 @@
 import LinkList from "@/components/LinkList";
+import VisitorCount from "@/components/VisitorCount";
 
 const profile = {
   name: "김개발",
@@ -35,6 +36,8 @@ export default function Home() {
         <p className="mt-2 text-[15px] leading-relaxed text-stone-600 dark:text-stone-300 text-center">
           {profile.bio}
         </p>
+
+        <VisitorCount />
 
         <LinkList links={links} />
       </div>
